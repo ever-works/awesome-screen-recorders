@@ -6,10 +6,10 @@ A curated directory of screen recording, async video messaging and screenshot to
 
 - [AI Video Editing for Recordings (2)](#ai-video-editing-for-recordings)
 - [Async Video Messaging (6)](#async-video-messaging)
-- [Demo & Tutorial Makers (3)](#demo--tutorial-makers)
+- [Demo & Tutorial Makers (4)](#demo--tutorial-makers)
 - [Open Source (7)](#open-source)
-- [Screen Recorders (4)](#screen-recorders)
-- [Screenshot Tools (1)](#screenshot-tools)
+- [Screen Recorders (5)](#screen-recorders)
+- [Screenshot Tools (2)](#screenshot-tools)
 
 
 ## AI Video Editing for Recordings
@@ -28,6 +28,7 @@ A curated directory of screen recording, async video messaging and screenshot to
 
 ## Demo & Tutorial Makers
 
+- [AutoZoom](https://autozoom.app/) - AutoZoom is a screen recorder for Windows and macOS that follows the cursor and zooms in on every click automatically, then adds motion blur and AI captions. It is aimed at makers and SaaS teams recording product demos and tutorials without manual editing. It is paid: $7.99/month or a $69 one-time lifetime license. ([Read more](/details/autozoom.md)) `Paid` `Screen Recording` `Auto Zoom` `AI Captions` `Windows` `macOS`
 - [Camtasia](https://www.techsmith.com/camtasia) - Camtasia is a screen recording and video editing suite for creating tutorials and presentations. It includes animations, quizzes, and multi-track editing on Windows and macOS. It is sold as a perpetual license with optional maintenance. ([Read more](/details/camtasia.md)) `Paid` `Screen Recording` `Video Editor` `Tutorials` `Windows` `macOS`
 - [Navattic](https://navattic.com/) - Navattic is a no-code interactive demo platform for creating product walkthroughs. It captures frontend screens and allows teams to publish guided tours without engineering. It is aimed at sales and marketing teams. ([Read more](/details/navattic.md)) `Paid` `Interactive Demo` `No-Code` `Product Tour` `SaaS`
 - [Walnut](https://www.walnut.io/) - Walnut is an interactive demo platform for building personalized product walkthroughs. It enables sales teams to capture and customize demo environments without code. It is a paid enterprise-focused tool. ([Read more](/details/walnut.md)) `Paid` `Interactive Demo` `Sales` `No-Code` `Product Tour`
@@ -44,6 +45,7 @@ A curated directory of screen recording, async video messaging and screenshot to
 
 ## Screen Recorders
 
+- [CamSwitch](https://camswitch.app/) - CamSwitch is a multi-camera recording studio for Apple silicon Macs. It records the screen and several cameras in one take, saves each camera as its own file, can stream live, and edits recordings through their transcript. It is a one-time purchase with a seven-day trial. ([Read more](/details/camswitch.md)) `Paid` `macOS` `Screen Recording` `Video Editor` `Live Streaming`
 - [Screen Studio](https://www.screenstudio.app/) - Screen Studio is a macOS screen recording application that automatically applies zoom effects, cursor smoothing, and background padding. It targets creators making product demos and social media videos. It is a paid one-time purchase or subscription. ([Read more](/details/screen-studio.md)) `Paid` `macOS` `Screen Recording` `Demo Videos` `Cursor Effects`
 - [ScreenFlow](https://www.telestream.net/screenflow) - ScreenFlow is a macOS screen recording and video editing application for creating tutorials and demos. It includes multi-track editing, animations, and direct publishing to video platforms. It is sold as a paid license. ([Read more](/details/screenflow.md)) `Paid` `macOS` `Screen Recording` `Video Editor` `Tutorials`
 - [ScreenPal](https://screenpal.com/) - ScreenPal, formerly Screencast-O-Matic, is a screen recorder and video editor for creating tutorials and demonstrations. It offers screen capture, webcam overlay, and basic editing tools. It has a free version and paid premium plans. ([Read more](/details/screenpal.md)) `Freemium` `Screen Recording` `Video Editor` `Tutorials` `Education`
@@ -52,6 +54,7 @@ A curated directory of screen recording, async video messaging and screenshot to
 ## Screenshot Tools
 
 - [CleanShot X](https://cleanshot.com/) - CleanShot X is a macOS screenshot and screen recording tool with annotation, editing, and cloud upload. It includes a built-in editor and options to hide desktop icons during capture. It is sold as a paid license with optional cloud storage. ([Read more](/details/cleanshot-x.md)) `Paid` `macOS` `Screenshot` `Screen Recording` `Annotation`
+- [Cleanss](https://cleanss.app/) - Cleanss is a screenshot app for Mac and Windows with backgrounds, window frames, 3D tilt and annotations. It scans each capture on the device and blurs passwords, API keys, emails and card numbers before sharing. It is sold as a one-time lifetime licence from $19. ([Read more](/details/cleanss.md)) `Paid` `Screenshot` `Annotation` `Privacy` `Windows` `macOS`
 
 
 ## ™️ Legal
